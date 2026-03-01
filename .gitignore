@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Project specific
+app/tasks.json
+app/devices.json
+
+# Operating System
+.DS_Store
+Thumbs.db
